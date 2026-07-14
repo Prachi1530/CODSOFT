@@ -1,72 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+
+    <title>Calculator</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
-    
-    <header>
-        <div class="logo">
-            <h2> Portfolio</h2>
+    <div class="calculator">
+
+        <h2>Calculator</h2>
+
+        <input type="text" id="display" readonly>
+
+        <div class="buttons">
+
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="deleteLast()">DEL</button>
+            <button onclick="appendValue('%')">%</button>
+            <button onclick="appendValue('/')">/</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('*')">*</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('-')">-</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('+')">+</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+
         </div>
 
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Skills</a></li>
-                <li><a href="#">Projects</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    </div>
 
-    
-    <section class="hero">
-        <div class="hero-text">
-            <h1>PRACHI DALAVI</h1>
-            <p>
-                Hi, I am a Computer Science Engineering student.
-                I am learning Web Development, Java and AI/ML
-
-            </p>
-
-            <button>Hire Me</button>
-        </div>
-
-        <div class="hero-image">
-            <img src="c:\Users\Admin\Downloads\prachi.jpg.jpg" alt="Profile">
-        </div>
-    </section>
-
-    
-    <section id="about" class="about">
-        <div class="about-image">
-            <img src="c:\Users\Admin\Downloads\prachi.jpg.jpg" alt="Profile">
-        </div>
-
-        <div class="about-text">
-            <h2>ABOUT ME</h2>
-
-            <p>
-                I am Prachi Dalavi, a Computer Science Engineering student at DKTE Society's Textile & Engineering Institute.
-                 I am passionate about technology and continuously learning new skills in programming and software development.
-                 My areas of interest include Java Programming, Web Development, and Artificial Intelligence.
-                  I enjoy building projects that help me improve my problem-solving and technical abilities.
-                  Currently, I am focusing on strengthening my knowledge of HTML, CSS, JavaScript, and Java while gaining practical experience through internships and personal projects.
-                   My goal is to become a skilled software developer and contribute to innovative technology solutions.
-            </p>
-
-            
-
-            <a href="c:\Users\Admin\Documents\resume.pdf" class="btn">Download Resume</a>
-        </div>
-    </section>
+    <script src="script.js"></script>
 
 </body>
+
 </html>
